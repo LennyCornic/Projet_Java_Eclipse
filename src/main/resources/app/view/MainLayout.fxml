@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane prefHeight="450.0" prefWidth="600.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/8.0.40" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.views.MainLayoutController">
+	<!--<top>
+		<MenuBar BorderPane.alignment="CENTER">
+			<menus>
+				<Menu mnemonicParsing="false" text="File">
+					<items>
+					<MenuItem mnemonicParsing="false" onAction="#gotoHome" text="Home" />
+					<SeparatorMenuItem mnemonicParsing="false" />
+						<MenuItem mnemonicParsing="false" onAction="#closeApplication" text="Close" />
+
+
+					</items>
+				</Menu>
+				<Menu mnemonicParsing="false" text="Administration">
+					<items>
+						<MenuItem mnemonicParsing="false" onAction="#gotoQuestionAdmin" text="Edit questions" />
+					</items>
+				</Menu>
+			</menus>
+		</MenuBar>
+	</top>!-->
+</BorderPane>
